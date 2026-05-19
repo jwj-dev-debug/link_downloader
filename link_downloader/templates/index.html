@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>유튜브 변환기</title>
+</head>
+<body>
+  <h1>유튜브 MP4 / MP3 다운로드</h1>
+
+  <form action="/download" method="post">
+    <input 
+      type="text" 
+      name="url" 
+      placeholder="유튜브 링크 입력" 
+      style="width: 400px;"
+      required
+    >
+
+    <br><br>
+
+    <label>
+      <input type="radio" name="type" value="mp4" checked>
+      MP4
+    </label>
+
+    <label>
+      <input type="radio" name="type" value="mp3">
+      MP3
+    </label>
+
+    <br><br>
+
+    <button type="submit">다운로드</button>
+  </form>
+</body>
+</html>
